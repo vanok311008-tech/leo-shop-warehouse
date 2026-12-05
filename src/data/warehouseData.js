@@ -25,6 +25,13 @@ export const INITIAL_PRODUCTS = [
     minStock: 4,
     zone: 'Сектор А-1',
     updatedAt: '2026-12-04',
+    images: [
+      '/images/table1.png',
+      '/images/table2.png',
+      '/images/table3.png',
+      '/images/table4.png'
+    ],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-202',
@@ -40,6 +47,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 10,
     zone: 'Сектор Д-2',
     updatedAt: '2026-12-04',
+    images: ['/images/table1.png', '/images/table2.png'],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-203',
@@ -55,6 +64,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 25,
     zone: 'Сектор Е-5',
     updatedAt: '2026-12-04',
+    images: ['/images/table1.png'],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-204',
@@ -70,6 +81,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 3,
     zone: 'Сектор Б-3',
     updatedAt: '2026-12-03',
+    images: ['/images/table1.png'],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-205',
@@ -85,6 +98,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 2,
     zone: 'Сектор Д-1',
     updatedAt: '2026-12-03',
+    images: ['/images/table1.png'],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-206',
@@ -100,6 +115,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 6,
     zone: 'Сектор Б-1',
     updatedAt: '2026-12-02',
+    images: ['/images/table1.png'],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-207',
@@ -115,6 +132,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 4,
     zone: 'Сектор А-3',
     updatedAt: '2026-12-02',
+    images: ['/images/table1.png'],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-208',
@@ -130,6 +149,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 5,
     zone: 'Сектор А-4',
     updatedAt: '2026-12-01',
+    images: ['/images/table1.png'],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-209',
@@ -145,6 +166,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 15,
     zone: 'Сектор В-1',
     updatedAt: '2026-12-04',
+    images: ['/images/table1.png'],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-210',
@@ -160,6 +183,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 5,
     zone: 'Сектор Е-2',
     updatedAt: '2026-12-04',
+    images: ['/images/table1.png'],
+    image: '/images/table1.png'
   },
   {
     id: 'LEO-211',
@@ -175,6 +200,8 @@ export const INITIAL_PRODUCTS = [
     minStock: 4,
     zone: 'Сектор Б-4',
     updatedAt: '2026-12-03',
+    images: ['/images/table1.png'],
+    image: '/images/table1.png'
   },
 ];
 
@@ -183,20 +210,10 @@ export const INITIAL_OPERATIONS = [
     id: 'OP-901',
     date: '2026-12-04 11:20',
     type: 'income',
-    productSku: 'sp9590',
-    productName: 'Інноваційна плазмова кухонна запальничка',
-    quantity: 30,
+    productSku: 'Jam12121',
+    productName: 'Круглий скляний музичний журнальний столик з LED підсвіткою',
+    quantity: 14,
     user: 'Адміністратор складу',
-    comment: 'Партія від імпортера за накладною №302',
-  },
-  {
-    id: 'OP-902',
-    date: '2026-12-04 13:45',
-    type: 'outcome',
-    productSku: '2018652',
-    productName: 'М’яка плюшева іграшка подушка / Гусак-обіймусь 90см',
-    quantity: 3,
-    user: 'Менеджер інтернет-магазину',
-    comment: 'Замовлення клієнта сайту leo-shop.com.ua',
-  },
+    comment: 'Початкова інвентаризація залишків',
+  }
 ];
